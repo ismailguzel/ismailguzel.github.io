@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "files/**"
+    - "photos/**"
+
+website:
+  title: "İsmail Güzel"
+  site-url: https://ismailguzel.github.io
+  search: false
+  navbar:
+    pinned: true
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Code
+        href: code.qmd
+    right:
+      - icon: github
+        href: https://github.com/ismailguzel
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/ismail-g%C3%BCzel-phd-7b9935a2/
+        aria-label: LinkedIn
+      - icon: twitter-x
+        href: https://twitter.com/Guzel__Ismail
+        aria-label: X (Twitter)
+      - icon: envelope
+        href: mailto:guzelism@msu.edu
+        aria-label: Email
+  page-footer:
+    left: "© 2026 İsmail Güzel"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/light.scss]
+      dark: [darkly, styles/dark.scss]
+    css: styles/custom.css
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">

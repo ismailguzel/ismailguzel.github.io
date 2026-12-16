@@ -1,0 +1,27 @@
+/*-- scss:defaults --*/
+$body-bg: #fcfcfd;
+$body-color: #18202c;
+$primary: #0f5c5c;
+$link-color: #0f5c5c;
+$navbar-bg: #ffffff;
+$navbar-fg: #111827;
+$navbar-hl: #0f5c5c;
+$font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+$font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+/*-- scss:rules --*/
+:root {
+  --surface: #ffffff;
+  --surface-subtle: #f4f6f8;
+  --border-subtle: #e5e8ee;
+  --text-main: #18202c;
+  --text-muted: #526071;
+  --accent: #0f5c5c;
+  --accent-hover: #0a4242;
+  --accent-soft: rgba(15, 92, 92, 0.08);
+  --shadow-hover: 0 8px 24px rgba(15, 23, 42, 0.07);
+  --nav-bg: rgba(255, 255, 255, 0.94);
+  --nav-fg: #111827;
+  --nav-muted: #4b5563;
+  --nav-border: #e5e8ee;
+}

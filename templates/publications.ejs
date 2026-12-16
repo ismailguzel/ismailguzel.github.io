@@ -1,0 +1,46 @@
+```{=html}
+<div class="pub-list">
+<%
+  const highlightAuthor = (authors) => {
+    if (!authors) return "";
+    return authors.replace(/İsmail Güzel/g, "<strong>İsmail Güzel</strong>");
+  };
+
+  let currentYear = null;
+  for (const item of items) {
+    const yearStr = String(item.year || "");
+    if (yearStr !== currentYear) {
+      currentYear = yearStr;
+%>
+  <h2 class="pub-year-heading"><%= currentYear %></h2>
+<%
+    }
+%>
+  <article class="pub-item<%= item.image ? '' : ' pub-no-thumb' %>" <%= metadataAttrs(item) %>>
+    <% if (item.image) { %>
+      <div class="pub-thumb-wrap">
+        <img src="<%- item.image %>" alt="<%= item.title %>" loading="lazy">
+      </div>
+    <% } %>
+    <div class="pub-body">
+      <h3 class="pub-title"><%= item.title %></h3>
+      <div class="pub-authors"><%= highlightAuthor(item.authors) %></div>
+      <div class="pub-venue"><%= item.venue %></div>
+      <div class="pub-meta-row">
+        <% if (item.featured) { %>
+          <span class="pub-badge"><i class="bi bi-star-fill"></i> <%= item.featured %></span>
+        <% } %>
+        <% if (item.links && item.links.length) { %>
+          <% for (const link of item.links) { %>
+            <a class="pub-link-btn" href="<%- link.url %>" target="_blank" rel="noopener">
+              <% if (link.icon) { %><i class="bi bi-<%- link.icon %>"></i><% } %>
+              <%= link.label %>
+            </a>
+          <% } %>
+        <% } %>
+      </div>
+    </div>
+  </article>
+<% } %>
+</div>
+```

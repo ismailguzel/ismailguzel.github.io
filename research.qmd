@@ -1,0 +1,38 @@
+---
+title: "Research"
+subtitle: "Publications, preprints, and tutorial materials"
+listing:
+  id: publications
+  contents: publications.yml
+  template: templates/publications.ejs
+---
+
+```{=html}
+<div class="profile-links" style="margin-bottom: 1.5rem;">
+  <a class="pill-btn" href="https://scholar.google.com/citations?user=7TCwAaUAAAAJ" target="_blank" rel="noopener">
+    <i class="ai ai-google-scholar"></i> Google Scholar
+  </a>
+  <a class="pill-btn" href="https://orcid.org/0000-0002-5888-7025" target="_blank" rel="noopener">
+    <i class="ai ai-orcid"></i> ORCID: 0000-0002-5888-7025
+  </a>
+  <a class="pill-btn" href="https://www.webofscience.com/wos/author/record/AAD-4990-2022" target="_blank" rel="noopener">
+    <i class="ai ai-clarivate"></i> Web of Science: AAD-4990-2022
+  </a>
+  <a class="pill-btn" href="https://www.scopus.com/authid/detail.uri?authorId=57211226419" target="_blank" rel="noopener">
+    <i class="ai ai-scopus"></i> Scopus: 57211226419
+  </a>
+</div>
+```
+
+::: {#publications}
+:::
+
+## Video Tutorials
+
+This tutorial has three steps: getting started with R and RStudio, using `ripserr` and the `TDA` package, and financial time series clustering with Persistence Landscapes. Recorded for the [AATRN + WINCOMPTOP Tutorial-a-thon (Fall 2021)](https://sites.google.com/view/aatrn-tutorial-a-thon).
+
+```{=html}
+<div class="video-frame">
+  <iframe src="https://www.youtube.com/embed/YqbqqyY50EQ" title="AATRN + WINCOMPTOP TDA Tutorial" allowfullscreen loading="lazy"></iframe>
+</div>
+```

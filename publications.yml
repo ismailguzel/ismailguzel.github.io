@@ -1,0 +1,185 @@
+- title: "Robust Short-Term OEE Forecasting in Industry 4.0 via Topological Data Analysis"
+  year: 2027
+  authors: "Korkut Anapa, İsmail Güzel, Ceylan Yozgatlıgil"
+  venue: "Data Mining and Knowledge Discovery, 41, 4 (2027)"
+  image: photos/publications/api3.png
+  links:
+    - label: Journal
+      url: https://doi.org/10.1007/s10618-026-01297-6
+      icon: journal-text
+    - label: arXiv
+      url: https://arxiv.org/abs/2507.02890
+      icon: file-earmark-text
+
+- title: "Persistence Landscapes for Topological Analog Retrieval in Market Risk Forecasting"
+  year: 2026
+  authors: "İsmail Güzel"
+  venue: "Computational Economics (2026)"
+  image: photos/publications/persistence-landscapes-market-risk.png
+  links:
+    - label: Journal
+      url: https://doi.org/10.1007/s10614-026-11508-3
+      icon: journal-text
+
+- title: "Persistent Homology of Time Series through Complex Networks"
+  year: 2026
+  authors: "İsmail Güzel"
+  venue: "Preprint (2026)"
+  image: photos/publications/ph-complex-networks.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2605.01624
+      icon: file-earmark-text
+
+- title: "Enhancing First-Shot Anomalous Sound Detection in Noisy Industrial Environments"
+  year: 2026
+  authors: "Korkut Anapa, İsmail Güzel, Ceylan Yozgatlıgil"
+  venue: "IEEE 28th International Workshop on Multimedia Signal Processing (MMSP 2026), accepted"
+  image: photos/publications/mmsp2026-asd.png
+  links:
+    - label: Conference
+      url: https://attend.ieee.org/mmsp-2026/
+      icon: easels
+
+- title: "BeTiSe: A Comprehensive Benchmark Dataset for Univariate Time Series Stationarity and Structural Analysis"
+  year: 2026
+  authors: "K. R. Gür, P. C. Yazıcı, P. Erkaya, Y. Türkmen, B. Baytak, İsmail Güzel, P. Karagöz, C. Yozgatlıgil"
+  venue: "Comput. Sci. Math. Forum 16(1), 24 (2026) · ITISE Proceedings"
+  image: photos/publications/betise.png
+  links:
+    - label: Conference
+      url: https://doi.org/10.3390/cmsf2026016024
+      icon: easels
+
+- title: "Teaspoon: A Python Package for Topological Signal Processing"
+  year: 2025
+  authors: "Firas A. Khasawneh, Elizabeth Munch, Danielle Barnes, Max M. Chumley, İsmail Güzel, Audun D. Myers, Sunia Tanweer, Sarah Tymochko, and Melih Yesilli"
+  venue: "Journal of Open Source Software (2025)"
+  image: photos/publications/teaspoon.png
+  links:
+    - label: Journal
+      url: https://joss.theoj.org/papers/10.21105/joss.07243
+      icon: journal-text
+
+- title: "An Overall Equipment Efficiency Predictive Analysis of a Hydraulic Press System by Time Series Forecasting with Topological Features"
+  year: 2024
+  authors: "Korkut Anapa, İsmail Güzel, Ceylan Yozgatlıgil"
+  venue: "Proceedings of International Data Science and Statistics Congress: Artificial Intelligence (IDSSC 2024)"
+  image: photos/publications/oee-conference.png
+  links:
+    - label: Conference
+      url: https://open.metu.edu.tr/handle/11511/113312
+      icon: easels
+
+- title: "Bacterial microbiome diversity along poultry slaughtering lines: insights from chicken carcasses and environmental sources"
+  year: 2024
+  authors: "Arife Ezgi Telli, Yusuf Biçer, Nihat Telli, Gonca Sönmez, Gamze Turkal, İsmail Güzel"
+  venue: "Journal of Veterinary Research (2024)"
+  image: photos/publications/pca-microbiome.png
+  links:
+    - label: Journal
+      url: https://intapi.sciendo.com/pdf/10.2478/jvetres-2024-0051
+      icon: journal-text
+
+- title: "Classification of Stochastic Processes with Topological Data Analysis"
+  year: 2023
+  authors: "İsmail Güzel, Atabey Kaygun"
+  venue: "Concurrency and Computation: Practice and Experience (2023)"
+  image: photos/publications/Stochastic_1.png
+  links:
+    - label: Journal
+      url: http://doi.org/10.1002/cpe.7732
+      icon: journal-text
+
+- title: "Phenolic Constituents, Antioxidant and Antimicrobial Activity and Clustering Analysis of Propolis Samples Based on PCA from Different Regions of Anatolia"
+  year: 2023
+  authors: "Ümit Altuntaş, İsmail Güzel, Beraat Özçelik"
+  venue: "Molecules (2023)"
+  image: photos/publications/propolis.png
+  links:
+    - label: Journal
+      url: https://www.mdpi.com/1420-3049/28/3/1121
+      icon: journal-text
+
+- title: "Detecting bifurcations in dynamical systems with CROCKER plots"
+  year: 2022
+  authors: "İsmail Güzel, Elizabeth Munch, Firas A. Khasawneh"
+  venue: "Chaos: An Interdisciplinary Journal of Nonlinear Science (2022)"
+  featured: "Featured Article"
+  image: photos/publications/CROCKER1.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2206.04861v2
+      icon: file-earmark-text
+    - label: Journal
+      url: https://aip.scitation.org/doi/abs/10.1063/5.0102421
+      icon: journal-text
+
+- title: "Attitudes and Behaviors of Turkish Consumers Regarding the Olive Oil Consumption"
+  year: 2022
+  authors: "Ümit Altuntaş, İsmail Güzel, Özlem Yılmaz, Sibel Uluata, Beraat Özçelik"
+  venue: "Erzincan University Journal of Science and Technology (2022)"
+  image: photos/publications/oliveoil.png
+  links:
+    - label: Journal
+      url: https://dergipark.org.tr/en/pub/erzifbed/issue/74037/1199660
+      icon: journal-text
+
+- title: "Persistent Homology, Matroids and Cobordism"
+  year: 2022
+  authors: "İsmail Güzel, Atabey Kaygun"
+  venue: "Preprint (2022)"
+  image: photos/publications/matroids.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2209.01099
+      icon: file-earmark-text
+
+- title: "Classification of Stochastic Processes with Topological Data Analysis"
+  year: 2022
+  authors: "İsmail Güzel, Atabey Kaygun"
+  venue: "Proceedings of BASARIM 2022 - 7th High-Performance Computing Conference"
+  image: photos/publications/Stochastic.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2206.03973
+      icon: file-earmark-text
+    - label: Conference
+      url: https://indico.truba.gov.tr/event/50/attachments/231/457/BASARIM2022_Proceedings.pdf
+      icon: easels
+
+- title: "A Case study on Identifying Bifurcation and Chaos with CROCKER Plots"
+  year: 2022
+  authors: "İsmail Güzel, Elizabeth Munch, Firas A. Khasawneh"
+  venue: "Proceedings of TDA Workshop at SDM 2022 (SIAM Data Mining)"
+  image: photos/publications/Bifurcation.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2204.06321
+      icon: file-earmark-text
+    - label: Conference
+      url: https://arxiv.org/html/2204.01142
+      icon: easels
+
+- title: "A New Non-Archimedean Metric on Persistent Homology"
+  year: 2022
+  authors: "İsmail Güzel, Atabey Kaygun"
+  venue: "Computational Statistics (2022)"
+  image: photos/publications/Cophenetic.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2012.02655
+      icon: file-earmark-text
+    - label: Journal
+      url: https://link.springer.com/article/10.1007/s00180-021-01187-z
+      icon: journal-text
+
+- title: "Operator Splitting Methods For Computation Of Eigenvalues Of Regular Sturm-Liouville Problems"
+  year: 2019
+  authors: "İsmail Güzel, Meltem Adiyaman, Şennur Somalı"
+  venue: "Survey in Mathematics and its Applications (2019)"
+  image: photos/publications/Eigenvalue.png
+  links:
+    - label: Journal
+      url: https://www.utgjiu.ro/math/sma/v14/p14_14.pdf
+      icon: journal-text

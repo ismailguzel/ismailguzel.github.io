@@ -1,0 +1,82 @@
+---
+title: ""
+pagetitle: "İsmail Güzel, PhD"
+---
+
+```{=html}
+<div class="home-split">
+  <div class="home-sidebar">
+    <div class="profile-photo-wrap">
+      <img src="photos/avatar.jpg" alt="İsmail Güzel">
+    </div>
+    <h1 class="profile-name">İsmail Güzel, PhD</h1>
+    <p class="profile-role">MSCA Global Postdoctoral Fellow</p>
+    <p class="profile-loc">Michigan State University · TÜBİTAK ULAKBİM</p>
+
+    <div class="profile-links">
+      <a class="pill-btn pill-btn-primary" href="files/main-classic.pdf" target="_blank" rel="noopener">
+        <i class="bi bi-file-earmark-person"></i> CV
+      </a>
+      <a class="pill-btn" href="https://orcid.org/0000-0002-5888-7025" target="_blank" rel="noopener">
+        <i class="ai ai-orcid"></i> ORCID
+      </a>
+      <a class="pill-btn" href="https://github.com/ismailguzel" target="_blank" rel="noopener">
+        <i class="bi bi-github"></i> GitHub
+      </a>
+      <a class="pill-btn" href="https://www.linkedin.com/in/ismail-g%C3%BCzel-phd-7b9935a2/" target="_blank" rel="noopener">
+        <i class="bi bi-linkedin"></i> LinkedIn
+      </a>
+      <a class="pill-btn" href="https://twitter.com/Guzel__Ismail" target="_blank" rel="noopener">
+        <i class="bi bi-twitter-x"></i> X
+      </a>
+      <a class="pill-btn" href="mailto:guzelism@msu.edu">
+        <i class="bi bi-envelope"></i> Email
+      </a>
+    </div>
+  </div>
+
+  <div class="home-main">
+    <h2>Overview</h2>
+    <div class="home-bio">
+      <p>
+        I develop <strong>topological data analysis</strong> and <strong>machine learning</strong> methods for time series, dynamical systems, and climate extremes &mdash; alongside work on <strong>LLMs</strong> (fine-tuning, local inference, and agentic AI), open-source scientific software, and GPU-scale HPC.
+      </p>
+      <p>
+        Currently an <strong>MSCA Global Postdoctoral Fellow</strong> leading
+        <a href="https://cordis.europa.eu/project/id/101271995" target="_blank" rel="noopener">TOPOCLIM-EWS</a>
+        with <a href="http://elizabethmunch.com" target="_blank" rel="noopener">Dr. Elizabeth Munch</a> (MSU)
+        and <a href="https://blog.metu.edu.tr/ceylan/" target="_blank" rel="noopener">Dr. Ceylan Yozgatlıgil</a> (METU).
+        Previously Senior Researcher at
+        <a href="https://www.truba.gov.tr/index.php/en/main-page/" target="_blank" rel="noopener">TRUBA HPC Center</a>,
+        <a href="https://ulakbim.tubitak.gov.tr/en" target="_blank" rel="noopener">TÜBİTAK ULAKBİM</a>.
+      </p>
+    </div>
+
+    <h2>Research Interests</h2>
+    <div class="interest-tags">
+      <span class="interest-tag">Topological Data Analysis</span>
+      <span class="interest-tag">Time Series &amp; Dynamical Systems</span>
+      <span class="interest-tag">Climate Extremes (EWS)</span>
+      <span class="interest-tag">Machine Learning &amp; AI</span>
+      <span class="interest-tag">HPC &amp; Multi-GPU Systems</span>
+      <span class="interest-tag">LLMs, Fine-Tuning &amp; Local Inference</span>
+      <span class="interest-tag">Agentic AI</span>
+    </div>
+
+    <h2>Contact</h2>
+    <div class="contact-grid">
+      <div class="contact-box">
+        <div class="contact-label">Email</div>
+        <a href="mailto:guzelism@msu.edu">guzelism@msu.edu</a><br>
+        <a href="mailto:ismailgzel@gmail.com">ismailgzel@gmail.com</a>
+      </div>
+      <div class="contact-box">
+        <div class="contact-label">Office</div>
+        428 South Shaw Lane<br>
+        Engineering Building, Room 1508<br>
+        Michigan State University, East Lansing, MI 48824
+      </div>
+    </div>
+  </div>
+</div>
+```

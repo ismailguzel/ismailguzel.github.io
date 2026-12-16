@@ -1,0 +1,17 @@
+- title: "BeTiSe: Benchmark Time Series Generator"
+  role: "Author · Python Library"
+  description: "A Python library for generating synthetic time series datasets with configurable statistical properties and rich metadata."
+  image: photos/publications/betise.png
+  links:
+    - label: GitHub
+      url: https://github.com/ismailguzel/betise
+      icon: github
+
+- title: "Teaspoon: A Python Package for Topological Signal Processing"
+  role: "Co-Author · Scientific Software (JOSS 2025)"
+  description: "Open-source Python library for computing topological features from time series and dynamical systems."
+  image: photos/publications/teaspoon.png
+  links:
+    - label: JOSS Paper
+      url: https://joss.theoj.org/papers/10.21105/joss.07243
+      icon: journal-text

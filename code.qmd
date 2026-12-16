@@ -1,0 +1,11 @@
+---
+title: "Code & Software"
+subtitle: "Open-source libraries and scientific computing tools"
+listing:
+  id: software
+  contents: software.yml
+  template: templates/software.ejs
+---
+
+::: {#software}
+:::

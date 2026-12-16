@@ -1,0 +1,30 @@
+```{=html}
+<div class="pub-list">
+<% for (const item of items) { %>
+  <article class="pub-item" <%= metadataAttrs(item) %>>
+    <% if (item.image) { %>
+      <div class="pub-thumb-wrap">
+        <img src="<%- item.image %>" alt="<%= item.title %>" loading="lazy">
+      </div>
+    <% } %>
+    <div class="pub-body">
+      <h3 class="pub-title"><%= item.title %></h3>
+      <% if (item.role) { %>
+        <div class="pub-authors"><span class="pub-badge"><%= item.role %></span></div>
+      <% } %>
+      <p class="mb-2" style="font-size: 0.93rem; color: var(--text-muted); margin-top: 0.35rem;"><%= item.description %></p>
+      <div class="pub-meta-row">
+        <% if (item.links && item.links.length) { %>
+          <% for (const link of item.links) { %>
+            <a class="pub-link-btn" href="<%- link.url %>" target="_blank" rel="noopener">
+              <% if (link.icon) { %><i class="bi bi-<%- link.icon %>"></i><% } %>
+              <%= link.label %>
+            </a>
+          <% } %>
+        <% } %>
+      </div>
+    </div>
+  </article>
+<% } %>
+</div>
+```
