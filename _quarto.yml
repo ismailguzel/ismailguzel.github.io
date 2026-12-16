@@ -10,6 +10,7 @@ website:
   site-url: https://ismailguzel.github.io
   search: false
   navbar:
+    title: false
     pinned: true
     left:
       - text: Home
@@ -18,19 +19,6 @@ website:
         href: research.qmd
       - text: Code
         href: code.qmd
-    right:
-      - icon: github
-        href: https://github.com/ismailguzel
-        aria-label: GitHub
-      - icon: linkedin
-        href: https://www.linkedin.com/in/ismail-g%C3%BCzel-phd-7b9935a2/
-        aria-label: LinkedIn
-      - icon: twitter-x
-        href: https://twitter.com/Guzel__Ismail
-        aria-label: X (Twitter)
-      - icon: envelope
-        href: mailto:guzelism@msu.edu
-        aria-label: Email
   page-footer:
     left: "© 2026 İsmail Güzel"
     right: "Built with [Quarto](https://quarto.org)"
