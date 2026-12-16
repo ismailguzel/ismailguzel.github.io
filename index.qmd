@@ -9,14 +9,14 @@ pagetitle: "İsmail Güzel, PhD"
     <h2>Overview</h2>
     <div class="home-bio">
       <p>
-        I develop <strong>topological data analysis</strong> and <strong>machine learning</strong> methods for time series, dynamical systems, and climate extremes &mdash; alongside work on <strong>LLMs</strong> (fine-tuning, local inference, and agentic AI), open-source scientific software, and GPU-scale HPC.
+        My research lies at the intersection of <strong>applied mathematics</strong>, <strong>applied topology</strong>, and <strong>data science</strong>, with broader interests in <strong>machine learning</strong>, <strong>LLMs &amp; agentic AI</strong>, and <strong>high-performance computing</strong>. I am particularly interested in turning mathematical structure into scalable methods and open-source tools for complex data &mdash; from dynamical systems and time series to climate extremes.
       </p>
       <p>
-        Currently an <strong>MSCA Global Postdoctoral Fellow</strong> leading
+        I am currently an <strong>MSCA Global Postdoctoral Fellow</strong> leading
         <a href="https://cordis.europa.eu/project/id/101271995" target="_blank" rel="noopener">TOPOCLIM-EWS</a>
         with <a href="http://elizabethmunch.com" target="_blank" rel="noopener">Dr. Elizabeth Munch</a> (MSU)
-        and <a href="https://blog.metu.edu.tr/ceylan/" target="_blank" rel="noopener">Dr. Ceylan Yozgatlıgil</a> (METU).
-        Previously Senior Researcher at
+        and <a href="https://blog.metu.edu.tr/ceylan/" target="_blank" rel="noopener">Dr. Ceylan Yozgatlıgil</a> (METU),
+        and previously served as a Senior Researcher at
         <a href="https://www.truba.gov.tr/index.php/en/main-page/" target="_blank" rel="noopener">TRUBA HPC Center</a>,
         <a href="https://ulakbim.tubitak.gov.tr/en" target="_blank" rel="noopener">TÜBİTAK ULAKBİM</a>.
       </p>
@@ -34,17 +34,9 @@ pagetitle: "İsmail Güzel, PhD"
     </div>
 
     <h2 id="contact">Contact</h2>
-    <div class="contact-grid">
-      <div class="contact-box">
-        <div class="contact-label">Email</div>
-        <span class="email-obfuscated">ismailgzel [at] gmail [dot] com</span>
-      </div>
-      <div class="contact-box">
-        <div class="contact-label">Office</div>
-        428 South Shaw Lane<br>
-        Engineering Building, Room 1508<br>
-        Michigan State University, East Lansing, MI 48824
-      </div>
+    <div class="contact-box">
+      <div class="contact-label">Email</div>
+      <span class="email-obfuscated">ismailgzel [at] gmail [dot] com</span>
     </div>
   </div>
 
