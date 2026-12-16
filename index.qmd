@@ -5,36 +5,6 @@ pagetitle: "İsmail Güzel, PhD"
 
 ```{=html}
 <div class="home-split">
-  <div class="home-sidebar">
-    <div class="profile-photo-wrap">
-      <img src="photos/avatar.jpg" alt="İsmail Güzel">
-    </div>
-    <h1 class="profile-name">İsmail Güzel, PhD</h1>
-    <p class="profile-role">MSCA Global Postdoctoral Fellow</p>
-    <p class="profile-loc">Michigan State University · TÜBİTAK ULAKBİM</p>
-
-    <div class="profile-links">
-      <a class="pill-btn pill-btn-primary" href="files/main-classic.pdf" target="_blank" rel="noopener">
-        <i class="bi bi-file-earmark-person"></i> CV
-      </a>
-      <a class="pill-btn" href="https://orcid.org/0000-0002-5888-7025" target="_blank" rel="noopener">
-        <i class="ai ai-orcid"></i> ORCID
-      </a>
-      <a class="pill-btn" href="https://github.com/ismailguzel" target="_blank" rel="noopener">
-        <i class="bi bi-github"></i> GitHub
-      </a>
-      <a class="pill-btn" href="https://www.linkedin.com/in/ismail-g%C3%BCzel-phd-7b9935a2/" target="_blank" rel="noopener">
-        <i class="bi bi-linkedin"></i> LinkedIn
-      </a>
-      <a class="pill-btn" href="https://twitter.com/Guzel__Ismail" target="_blank" rel="noopener">
-        <i class="bi bi-twitter-x"></i> X
-      </a>
-      <a class="pill-btn" href="mailto:guzelism@msu.edu">
-        <i class="bi bi-envelope"></i> Email
-      </a>
-    </div>
-  </div>
-
   <div class="home-main">
     <h2>Overview</h2>
     <div class="home-bio">
@@ -63,12 +33,11 @@ pagetitle: "İsmail Güzel, PhD"
       <span class="interest-tag">Agentic AI</span>
     </div>
 
-    <h2>Contact</h2>
+    <h2 id="contact">Contact</h2>
     <div class="contact-grid">
       <div class="contact-box">
         <div class="contact-label">Email</div>
-        <a href="mailto:guzelism@msu.edu">guzelism@msu.edu</a><br>
-        <a href="mailto:ismailgzel@gmail.com">ismailgzel@gmail.com</a>
+        <span class="email-obfuscated">ismailgzel [at] gmail [dot] com</span>
       </div>
       <div class="contact-box">
         <div class="contact-label">Office</div>
@@ -76,6 +45,36 @@ pagetitle: "İsmail Güzel, PhD"
         Engineering Building, Room 1508<br>
         Michigan State University, East Lansing, MI 48824
       </div>
+    </div>
+  </div>
+
+  <div class="home-sidebar">
+    <div class="profile-photo-wrap">
+      <img src="photos/avatar.jpg" alt="İsmail Güzel">
+    </div>
+    <h1 class="profile-name">İsmail Güzel, PhD</h1>
+    <p class="profile-role">MSCA Global Postdoctoral Fellow</p>
+    <p class="profile-loc">Michigan State University · TÜBİTAK ULAKBİM</p>
+
+    <div class="profile-links">
+      <a class="pill-btn pill-btn-primary" href="files/main-classic.pdf" target="_blank" rel="noopener">
+        <i class="bi bi-file-earmark-person"></i> CV
+      </a>
+      <a class="pill-btn" href="https://orcid.org/0000-0002-5888-7025" target="_blank" rel="noopener">
+        <i class="ai ai-orcid"></i> ORCID
+      </a>
+      <a class="pill-btn" href="https://github.com/ismailguzel" target="_blank" rel="noopener">
+        <i class="bi bi-github"></i> GitHub
+      </a>
+      <a class="pill-btn" href="https://www.linkedin.com/in/ismail-g%C3%BCzel-phd-7b9935a2/" target="_blank" rel="noopener">
+        <i class="bi bi-linkedin"></i> LinkedIn
+      </a>
+      <a class="pill-btn" href="https://twitter.com/Guzel__Ismail" target="_blank" rel="noopener">
+        <i class="bi bi-twitter-x"></i> X
+      </a>
+      <a class="pill-btn" href="#contact">
+        <i class="bi bi-envelope"></i> Email
+      </a>
     </div>
   </div>
 </div>

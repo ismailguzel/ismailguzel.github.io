@@ -99,7 +99,7 @@ body.quarto-light #quarto-header .navbar-toggler-icon {
 /* Home Split-Screen (Style A + B Hybrid) */
 .home-split {
   display: grid !important;
-  grid-template-columns: 265px minmax(0, 1fr) !important;
+  grid-template-columns: minmax(0, 1fr) 265px !important;
   gap: 2.75rem;
   align-items: start;
   margin-top: 0;
@@ -260,6 +260,12 @@ body.quarto-dark .pill-btn-primary:hover {
   margin-bottom: 0.25rem;
 }
 
+.email-obfuscated {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.88rem;
+  color: var(--text-main);
+}
+
 /* Research Publication Rows (Jon Barron Minimal + Subtle Card Elevation) */
 .pub-year-heading {
   font-size: 1.15rem;
@@ -410,6 +416,7 @@ body.quarto-dark .pill-btn-primary:hover {
 
   .home-sidebar {
     position: static;
+    order: -1;
     text-align: center;
     display: flex;
     flex-direction: column;
