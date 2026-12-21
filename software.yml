@@ -1,3 +1,15 @@
+- title: "TimeSeriesLens"
+  role: "Author · Python Application"
+  description: "An interactive tool for exploring eight patterns in time series, including trends, shifts in mean and variance, and anomalies. Analyze 500 observations from a CSV file or try one of ten synthetic examples."
+  image: photos/publications/timeserieslens.svg
+  links:
+    - label: GitHub
+      url: https://github.com/ismailguzel/TimeSeriesLens
+      icon: github
+    - label: Hugging Face Models
+      url: https://huggingface.co/iguzel/TimeSeriesLens-HGB-861-W
+      icon: box-seam
+
 - title: "BeTiSe: Benchmark Time Series Generator"
   role: "Author · Python Library"
   description: "A Python library for generating synthetic time series datasets with configurable statistical properties and rich metadata."
