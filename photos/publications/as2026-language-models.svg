@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <title>Time series and language model classification</title>
+  <rect width="480" height="300" fill="#f5f9fc" rx="15"/>
+  <g stroke="#dce7ef" stroke-width="2">
+    <path d="M30 68H450M30 120H450M30 172H450M76 30V188M158 30V188M240 30V188M322 30V188M404 30V188"/>
+  </g>
+  <path d="M30 157 44 141 56 163 68 130 82 146 94 112 108 137 120 105 134 128 148 95 162 108 175 67 189 87 202 51 215 84 227 74 239 107 251 86 262 122 278 109 290 147 306 130 318 163 331 145 344 158 358 119 371 141 384 95 397 116 411 77 424 97 438 52 450 64" stroke="#007c78" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#23476d">
+    <path d="M40 210H226Q240 210 240 224V252Q240 266 226 266H80L55 285V266H40Q26 266 26 252V224Q26 210 40 210Z"/>
+    <path d="M264 238H302M288 224L302 238 288 252" stroke="#23476d" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M52 230H98M116 230H151M169 230H213M52 247H79M97 247H156" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <rect x="326" y="210" width="128" height="56" rx="28" fill="#d0f1ec"/>
+  <path d="M345 246L366 229 385 242 400 227 417 244 435 229" stroke="#007c78" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -41,6 +41,16 @@
       url: https://attend.ieee.org/mmsp-2026/
       icon: easels
 
+- title: "On the Performance of Language Models in Structural Time-Series Classification"
+  year: 2026
+  authors: "Yağmur Türkmen, Kerem Recep Gür, Pınar Cemre Yazıcı, Pelin Erkaya, Berke Baytak, İsmail Güzel, Pınar Karagöz, Ceylan Yozgatlıgil"
+  venue: "22nd International Conference Applied Statistics 2026 · Conference abstract, pp. 63–64"
+  image: photos/publications/as2026-language-models.svg
+  links:
+    - label: Abstract
+      url: "https://as.mf.uni-lj.si/as2026book.pdf#page=65"
+      icon: file-earmark-text
+
 - title: "BeTiSe: A Comprehensive Benchmark Dataset for Univariate Time Series Stationarity and Structural Analysis"
   year: 2026
   authors: "K. R. Gür, P. C. Yazıcı, P. Erkaya, Y. Türkmen, B. Baytak, İsmail Güzel, P. Karagöz, C. Yozgatlıgil"
